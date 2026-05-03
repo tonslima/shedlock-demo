@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: abandoned-cart-postgres
+    environment:
+      POSTGRES_DB: abandoned_cart
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+
+  redis:
+    image: redis:7
+    container_name: abandoned-cart-redis
+    ports:
+      - "6379:6379"

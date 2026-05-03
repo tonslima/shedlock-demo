@@ -1,0 +1,68 @@
+### Add item to cart - User 3
+POST http://localhost:8081/carts/770e8400-e29b-41d4-a716-446655440002/items
+Content-Type: application/json
+
+{
+  "productName": "Calça Jeans",
+  "quantity": 1,
+  "price": 199.90
+}
+
+### Add item - User 3
+POST http://localhost:8081/carts/770e8400-e29b-41d4-a716-446655440002/items
+Content-Type: application/json
+
+{
+  "productName": "Boné New Era",
+  "quantity": 2,
+  "price": 89.90
+}
+
+### Add item - User 4
+POST http://localhost:8081/carts/880e8400-e29b-41d4-a716-446655440003/items
+Content-Type: application/json
+
+{
+  "productName": "Relógio Casio",
+  "quantity": 1,
+  "price": 349.90
+}
+
+### Add item - User 4
+POST http://localhost:8081/carts/880e8400-e29b-41d4-a716-446655440003/items
+Content-Type: application/json
+
+{
+  "productName": "Cinto de Couro",
+  "quantity": 1,
+  "price": 79.90
+}
+
+### Add item - User 5
+POST http://localhost:8081/carts/990e8400-e29b-41d4-a716-446655440004/items
+Content-Type: application/json
+
+{
+  "productName": "Óculos de Sol",
+  "quantity": 1,
+  "price": 259.90
+}
+
+### Add item - User 5
+POST http://localhost:8081/carts/990e8400-e29b-41d4-a716-446655440004/items
+Content-Type: application/json
+
+{
+  "productName": "Carteira de Couro",
+  "quantity": 1,
+  "price": 119.90
+}
+
+### Get cart - User 3
+GET http://localhost:8081/carts/770e8400-e29b-41d4-a716-446655440002
+
+### Get cart - User 4
+GET http://localhost:8081/carts/880e8400-e29b-41d4-a716-446655440003
+
+### Checkout - User 4
+POST http://localhost:8081/carts/880e8400-e29b-41d4-a716-446655440003/checkout
